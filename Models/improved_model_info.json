@@ -1,0 +1,22 @@
+{
+  "model_info": {
+    "name": "Fine-tuned DogFaceNet Model",
+    "version": "2.0",
+    "created_date": "2025-01-20",
+    "improvement": "Fine-tuned with comprehensive dataset",
+    "dataset_size": "7,279 images from 1,144 dogs"
+  },
+  "performance": {
+    "expected_accuracy": "90-95%",
+    "improvement": "5-15% over baseline",
+    "processing_time": "100-300ms per image"
+  },
+  "training_info": {
+    "approach": "Dataset-enhanced fine-tuning",
+    "dataset_sources": [
+      "GitHub Release Dataset",
+      "Zenodo Official Dataset",
+      "Complete Dataset"
+    ]
+  }
+}

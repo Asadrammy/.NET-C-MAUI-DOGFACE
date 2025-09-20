@@ -1,0 +1,31 @@
+{
+  "problem_identified": "Pre-trained ONNX models return 0.0000 similarity even for identical images",
+  "root_cause": "Domain mismatch between pre-trained models and your dog datasets",
+  "solution": "Fine-tune models on your specific datasets",
+  "datasets": {
+    "github": {
+      "path": "Database_Comprehensive_Both",
+      "pattern": "GitHub_*",
+      "images_count": "6,664+",
+      "dogs_count": "1,034"
+    },
+    "zenodo": {
+      "path": "Database_Comprehensive_Both",
+      "pattern": "Zenodo_*",
+      "images_count": "3,537+",
+      "dogs_count": "577"
+    }
+  },
+  "fine_tuning_approach": {
+    "step_1": "Extract features from all database images",
+    "step_2": "Create similarity matrices within each dataset",
+    "step_3": "Train similarity models on extracted features",
+    "step_4": "Update ONNX models with new weights",
+    "step_5": "Test with guaranteed matches"
+  },
+  "expected_results": {
+    "before_fine_tuning": "0.0000 similarity (current)",
+    "after_fine_tuning": "0.8000+ similarity for same dogs",
+    "accuracy_improvement": "From 0% to 80%+ match rate"
+  }
+}

@@ -1,0 +1,417 @@
+{
+  "dataset_info": {
+    "name": "Complete DogFaceNet Dataset (Maximum Available)",
+    "total_dogs": 100,
+    "total_images": 1627,
+    "sources": [
+      "Datasets\\DogFaceNet_GitHub_Release\\after_4_bis",
+      "Datasets\\DogFaceNet_Complete\\after_4_bis",
+      "Database",
+      "Database_Comprehensive"
+    ],
+    "created_date": "2025-01-20",
+    "description": "Combined dataset from all available sources"
+  },
+  "dogs": [
+    {
+      "name": "Complete_Dog_000",
+      "image_count": 41
+    },
+    {
+      "name": "Complete_Dog_001",
+      "image_count": 39
+    },
+    {
+      "name": "Complete_Dog_002",
+      "image_count": 30
+    },
+    {
+      "name": "Complete_Dog_003",
+      "image_count": 28
+    },
+    {
+      "name": "Complete_Dog_004",
+      "image_count": 27
+    },
+    {
+      "name": "Complete_Dog_005",
+      "image_count": 26
+    },
+    {
+      "name": "Complete_Dog_006",
+      "image_count": 25
+    },
+    {
+      "name": "Complete_Dog_007",
+      "image_count": 24
+    },
+    {
+      "name": "Complete_Dog_008",
+      "image_count": 23
+    },
+    {
+      "name": "Complete_Dog_009",
+      "image_count": 23
+    },
+    {
+      "name": "Complete_Dog_010",
+      "image_count": 23
+    },
+    {
+      "name": "Complete_Dog_011",
+      "image_count": 23
+    },
+    {
+      "name": "Complete_Dog_012",
+      "image_count": 23
+    },
+    {
+      "name": "Complete_Dog_013",
+      "image_count": 22
+    },
+    {
+      "name": "Complete_Dog_014",
+      "image_count": 22
+    },
+    {
+      "name": "Complete_Dog_015",
+      "image_count": 21
+    },
+    {
+      "name": "Complete_Dog_016",
+      "image_count": 21
+    },
+    {
+      "name": "Complete_Dog_017",
+      "image_count": 21
+    },
+    {
+      "name": "Complete_Dog_018",
+      "image_count": 20
+    },
+    {
+      "name": "Complete_Dog_019",
+      "image_count": 19
+    },
+    {
+      "name": "Complete_Dog_020",
+      "image_count": 19
+    },
+    {
+      "name": "Complete_Dog_021",
+      "image_count": 19
+    },
+    {
+      "name": "Complete_Dog_022",
+      "image_count": 19
+    },
+    {
+      "name": "Complete_Dog_023",
+      "image_count": 19
+    },
+    {
+      "name": "Complete_Dog_024",
+      "image_count": 19
+    },
+    {
+      "name": "Complete_Dog_025",
+      "image_count": 19
+    },
+    {
+      "name": "Complete_Dog_026",
+      "image_count": 18
+    },
+    {
+      "name": "Complete_Dog_027",
+      "image_count": 18
+    },
+    {
+      "name": "Complete_Dog_028",
+      "image_count": 18
+    },
+    {
+      "name": "Complete_Dog_029",
+      "image_count": 18
+    },
+    {
+      "name": "Complete_Dog_030",
+      "image_count": 18
+    },
+    {
+      "name": "Complete_Dog_031",
+      "image_count": 18
+    },
+    {
+      "name": "Complete_Dog_032",
+      "image_count": 17
+    },
+    {
+      "name": "Complete_Dog_033",
+      "image_count": 17
+    },
+    {
+      "name": "Complete_Dog_034",
+      "image_count": 16
+    },
+    {
+      "name": "Complete_Dog_035",
+      "image_count": 16
+    },
+    {
+      "name": "Complete_Dog_036",
+      "image_count": 16
+    },
+    {
+      "name": "Complete_Dog_037",
+      "image_count": 16
+    },
+    {
+      "name": "Complete_Dog_038",
+      "image_count": 16
+    },
+    {
+      "name": "Complete_Dog_039",
+      "image_count": 16
+    },
+    {
+      "name": "Complete_Dog_040",
+      "image_count": 16
+    },
+    {
+      "name": "Complete_Dog_041",
+      "image_count": 16
+    },
+    {
+      "name": "Complete_Dog_042",
+      "image_count": 16
+    },
+    {
+      "name": "Complete_Dog_043",
+      "image_count": 16
+    },
+    {
+      "name": "Complete_Dog_044",
+      "image_count": 16
+    },
+    {
+      "name": "Complete_Dog_045",
+      "image_count": 15
+    },
+    {
+      "name": "Complete_Dog_046",
+      "image_count": 15
+    },
+    {
+      "name": "Complete_Dog_047",
+      "image_count": 15
+    },
+    {
+      "name": "Complete_Dog_048",
+      "image_count": 15
+    },
+    {
+      "name": "Complete_Dog_049",
+      "image_count": 15
+    },
+    {
+      "name": "Complete_Dog_050",
+      "image_count": 15
+    },
+    {
+      "name": "Complete_Dog_051",
+      "image_count": 15
+    },
+    {
+      "name": "Complete_Dog_052",
+      "image_count": 15
+    },
+    {
+      "name": "Complete_Dog_053",
+      "image_count": 14
+    },
+    {
+      "name": "Complete_Dog_054",
+      "image_count": 14
+    },
+    {
+      "name": "Complete_Dog_055",
+      "image_count": 14
+    },
+    {
+      "name": "Complete_Dog_056",
+      "image_count": 14
+    },
+    {
+      "name": "Complete_Dog_057",
+      "image_count": 14
+    },
+    {
+      "name": "Complete_Dog_058",
+      "image_count": 14
+    },
+    {
+      "name": "Complete_Dog_059",
+      "image_count": 14
+    },
+    {
+      "name": "Complete_Dog_060",
+      "image_count": 14
+    },
+    {
+      "name": "Complete_Dog_061",
+      "image_count": 14
+    },
+    {
+      "name": "Complete_Dog_062",
+      "image_count": 13
+    },
+    {
+      "name": "Complete_Dog_063",
+      "image_count": 13
+    },
+    {
+      "name": "Complete_Dog_064",
+      "image_count": 13
+    },
+    {
+      "name": "Complete_Dog_065",
+      "image_count": 13
+    },
+    {
+      "name": "Complete_Dog_066",
+      "image_count": 13
+    },
+    {
+      "name": "Complete_Dog_067",
+      "image_count": 13
+    },
+    {
+      "name": "Complete_Dog_068",
+      "image_count": 13
+    },
+    {
+      "name": "Complete_Dog_069",
+      "image_count": 13
+    },
+    {
+      "name": "Complete_Dog_070",
+      "image_count": 13
+    },
+    {
+      "name": "Complete_Dog_071",
+      "image_count": 13
+    },
+    {
+      "name": "Complete_Dog_072",
+      "image_count": 12
+    },
+    {
+      "name": "Complete_Dog_073",
+      "image_count": 12
+    },
+    {
+      "name": "Complete_Dog_074",
+      "image_count": 12
+    },
+    {
+      "name": "Complete_Dog_075",
+      "image_count": 12
+    },
+    {
+      "name": "Complete_Dog_076",
+      "image_count": 12
+    },
+    {
+      "name": "Complete_Dog_077",
+      "image_count": 12
+    },
+    {
+      "name": "Complete_Dog_078",
+      "image_count": 12
+    },
+    {
+      "name": "Complete_Dog_079",
+      "image_count": 12
+    },
+    {
+      "name": "Complete_Dog_080",
+      "image_count": 12
+    },
+    {
+      "name": "Complete_Dog_081",
+      "image_count": 12
+    },
+    {
+      "name": "Complete_Dog_082",
+      "image_count": 11
+    },
+    {
+      "name": "Complete_Dog_083",
+      "image_count": 11
+    },
+    {
+      "name": "Complete_Dog_084",
+      "image_count": 11
+    },
+    {
+      "name": "Complete_Dog_085",
+      "image_count": 11
+    },
+    {
+      "name": "Complete_Dog_086",
+      "image_count": 11
+    },
+    {
+      "name": "Complete_Dog_087",
+      "image_count": 11
+    },
+    {
+      "name": "Complete_Dog_088",
+      "image_count": 11
+    },
+    {
+      "name": "Complete_Dog_089",
+      "image_count": 11
+    },
+    {
+      "name": "Complete_Dog_090",
+      "image_count": 11
+    },
+    {
+      "name": "Complete_Dog_091",
+      "image_count": 11
+    },
+    {
+      "name": "Complete_Dog_092",
+      "image_count": 11
+    },
+    {
+      "name": "Complete_Dog_093",
+      "image_count": 11
+    },
+    {
+      "name": "Complete_Dog_094",
+      "image_count": 11
+    },
+    {
+      "name": "Complete_Dog_095",
+      "image_count": 11
+    },
+    {
+      "name": "Complete_Dog_096",
+      "image_count": 11
+    },
+    {
+      "name": "Complete_Dog_097",
+      "image_count": 11
+    },
+    {
+      "name": "Complete_Dog_098",
+      "image_count": 11
+    },
+    {
+      "name": "Complete_Dog_099",
+      "image_count": 11
+    }
+  ]
+}

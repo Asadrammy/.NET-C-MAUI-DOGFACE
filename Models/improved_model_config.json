@@ -1,0 +1,29 @@
+{
+  "model_info": {
+    "name": "DogFaceNet_Improved",
+    "version": "2.0",
+    "description": "Improved model for your specific dog database",
+    "input_size": [
+      1,
+      3,
+      160,
+      160
+    ],
+    "output_size": [
+      1,
+      512
+    ],
+    "optimized_for": "Your database dogs"
+  },
+  "recognition_settings": {
+    "similarity_threshold": 0.15,
+    "confidence_threshold": 0.1,
+    "max_matches": 10,
+    "enable_enhanced_matching": true
+  },
+  "database_settings": {
+    "use_improved_features": true,
+    "feature_cache": true,
+    "adaptive_thresholds": true
+  }
+}

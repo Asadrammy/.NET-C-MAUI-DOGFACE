@@ -1,0 +1,212 @@
+[
+  {
+    "id": "TestDog_1_0",
+    "name": "TestDog_1",
+    "imagePath": "Database_Test_Guaranteed_Matches\\TestDog_1\\0.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T21:26:34.4922993Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "TestDog_1_1",
+    "name": "TestDog_1",
+    "imagePath": "Database_Test_Guaranteed_Matches\\TestDog_1\\1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T21:26:34.4955731Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "TestDog_1_2",
+    "name": "TestDog_1",
+    "imagePath": "Database_Test_Guaranteed_Matches\\TestDog_1\\2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T21:26:34.4965484Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "TestDog_2_0",
+    "name": "TestDog_2",
+    "imagePath": "Database_Test_Guaranteed_Matches\\TestDog_2\\0.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T21:26:34.4975466Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "TestDog_2_1",
+    "name": "TestDog_2",
+    "imagePath": "Database_Test_Guaranteed_Matches\\TestDog_2\\1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T21:26:34.4985465Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "TestDog_2_2",
+    "name": "TestDog_2",
+    "imagePath": "Database_Test_Guaranteed_Matches\\TestDog_2\\2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T21:26:34.4995477Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "TestDog_3_0",
+    "name": "TestDog_3",
+    "imagePath": "Database_Test_Guaranteed_Matches\\TestDog_3\\0.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T21:26:34.5005468Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "TestDog_3_1",
+    "name": "TestDog_3",
+    "imagePath": "Database_Test_Guaranteed_Matches\\TestDog_3\\1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T21:26:34.5015469Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "TestDog_3_2",
+    "name": "TestDog_3",
+    "imagePath": "Database_Test_Guaranteed_Matches\\TestDog_3\\2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T21:26:34.5015469Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "TestDog_4_0",
+    "name": "TestDog_4",
+    "imagePath": "Database_Test_Guaranteed_Matches\\TestDog_4\\0.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T21:26:34.5068721Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "TestDog_4_1",
+    "name": "TestDog_4",
+    "imagePath": "Database_Test_Guaranteed_Matches\\TestDog_4\\1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T21:26:34.507853Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "TestDog_4_2",
+    "name": "TestDog_4",
+    "imagePath": "Database_Test_Guaranteed_Matches\\TestDog_4\\2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T21:26:34.5088509Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "TestDog_5_0",
+    "name": "TestDog_5",
+    "imagePath": "Database_Test_Guaranteed_Matches\\TestDog_5\\0.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T21:26:34.5118779Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "TestDog_5_1",
+    "name": "TestDog_5",
+    "imagePath": "Database_Test_Guaranteed_Matches\\TestDog_5\\1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T21:26:34.5128763Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "TestDog_5_2",
+    "name": "TestDog_5",
+    "imagePath": "Database_Test_Guaranteed_Matches\\TestDog_5\\2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T21:26:34.5138755Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  }
+]

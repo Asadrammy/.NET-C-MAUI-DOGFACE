@@ -1,0 +1,32 @@
+{
+  "test_images": [
+    {
+      "path": "Database_Comprehensive_Both/GitHub_2/2.0.jpg",
+      "expected": "GitHub_2",
+      "description": "GitHub dataset dog #2"
+    },
+    {
+      "path": "Database_Comprehensive_Both/Zenodo_100/100.0.jpg",
+      "expected": "Zenodo_100",
+      "description": "Zenodo dataset dog #100"
+    },
+    {
+      "path": "Database_Comprehensive_Both/GitHub_5/5.0.jpg",
+      "expected": "GitHub_5",
+      "description": "GitHub dataset dog #5"
+    }
+  ],
+  "threshold_testing": {
+    "very_low": 0.1,
+    "low": 0.2,
+    "medium": 0.3,
+    "high": 0.4,
+    "very_high": 0.5
+  },
+  "expected_improvements": {
+    "processing_time": "Under 200ms",
+    "better_feedback": "Detailed confidence levels and suggestions",
+    "multiple_thresholds": "Test multiple similarity levels",
+    "user_guidance": "Clear explanations and next steps"
+  }
+}

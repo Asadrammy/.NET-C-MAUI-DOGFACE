@@ -1,0 +1,31 @@
+{
+  "feature_extractor": {
+    "name": "EnhancedDogFeatureExtractor",
+    "input_size": [
+      160,
+      160,
+      3
+    ],
+    "output_size": 512,
+    "methods": [
+      "histogram_features",
+      "color_features",
+      "texture_features",
+      "edge_features"
+    ]
+  },
+  "similarity_calculator": {
+    "name": "CustomSimilarityCalculator",
+    "methods": [
+      "cosine_similarity",
+      "euclidean_distance",
+      "histogram_intersection",
+      "color_distance"
+    ]
+  },
+  "database_optimization": {
+    "enable": true,
+    "cache_features": true,
+    "precompute_similarities": true
+  }
+}

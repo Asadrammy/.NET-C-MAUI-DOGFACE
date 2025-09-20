@@ -1,0 +1,47 @@
+{
+  "recognition_result_template": {
+    "header": "\ud83d\udd0d Enhanced Dog Face Recognition Results",
+    "processing_info": {
+      "time": "\u23f1\ufe0f Processing time: {time}ms",
+      "database": "\ud83d\udcca Database: {total_dogs} dogs searched",
+      "threshold": "\ud83c\udfaf Threshold used: {threshold}"
+    },
+    "match_result": {
+      "found": {
+        "status": "\u2705 MATCH FOUND!",
+        "dog_info": "\ud83d\udc15 Dog: {dog_name}",
+        "confidence": "\ud83c\udfaf Confidence: {confidence}%",
+        "similarity": "\ud83d\udcca Similarity: {similarity}",
+        "level": "\u2b50 Match Level: {level}"
+      },
+      "not_found": {
+        "status": "\u274c No exact match found",
+        "best_similarity": "\ud83d\udcca Best similarity: {similarity} (threshold: {threshold})",
+        "analysis": "\ud83d\udd0d Analysis: {analysis}",
+        "suggestions": "\ud83d\udca1 Suggestions: {suggestions}"
+      }
+    },
+    "confidence_explanation": {
+      "very_high": "This is almost certainly the correct dog",
+      "high": "This is very likely the correct dog",
+      "medium": "This could be the correct dog - verify manually",
+      "low": "Weak similarity - dog may not be in database",
+      "very_low": "Minimal similarity - check image quality",
+      "none": "No similarity detected - ensure clear dog face"
+    },
+    "suggestions": {
+      "no_match": [
+        "Try different images of the same dog",
+        "Ensure good lighting and clear face visibility",
+        "Check if this dog is already in the database",
+        "Consider adding this dog to the database",
+        "Verify the image shows a clear dog face"
+      ],
+      "low_confidence": [
+        "Verify the match manually",
+        "Use multiple images for verification",
+        "Check image quality and angle"
+      ]
+    }
+  }
+}

@@ -1,0 +1,3824 @@
+[
+  {
+    "id": "Dog_0_Dog_0_1",
+    "name": "Dog_0",
+    "imagePath": "Database\\Dog_0\\Dog_0_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.6931276Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_0_Dog_0_2",
+    "name": "Dog_0",
+    "imagePath": "Database\\Dog_0\\Dog_0_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.6954094Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_0_Dog_0_3",
+    "name": "Dog_0",
+    "imagePath": "Database\\Dog_0\\Dog_0_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.6962704Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_0_Dog_0_4",
+    "name": "Dog_0",
+    "imagePath": "Database\\Dog_0\\Dog_0_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.6962704Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_0_Dog_0_5",
+    "name": "Dog_0",
+    "imagePath": "Database\\Dog_0\\Dog_0_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7055212Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1_Dog_1_1",
+    "name": "Dog_1",
+    "imagePath": "Database\\Dog_1\\Dog_1_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7075162Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1_Dog_1_2",
+    "name": "Dog_1",
+    "imagePath": "Database\\Dog_1\\Dog_1_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7085246Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1_Dog_1_3",
+    "name": "Dog_1",
+    "imagePath": "Database\\Dog_1\\Dog_1_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7095152Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1_Dog_1_4",
+    "name": "Dog_1",
+    "imagePath": "Database\\Dog_1\\Dog_1_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7105138Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1_Dog_1_5",
+    "name": "Dog_1",
+    "imagePath": "Database\\Dog_1\\Dog_1_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7105138Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_100_Dog_100_1",
+    "name": "Dog_100",
+    "imagePath": "Database\\Dog_100\\Dog_100_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7119515Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_100_Dog_100_2",
+    "name": "Dog_100",
+    "imagePath": "Database\\Dog_100\\Dog_100_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7127692Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_100_Dog_100_3",
+    "name": "Dog_100",
+    "imagePath": "Database\\Dog_100\\Dog_100_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7127692Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_100_Dog_100_4",
+    "name": "Dog_100",
+    "imagePath": "Database\\Dog_100\\Dog_100_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7147757Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_100_Dog_100_5",
+    "name": "Dog_100",
+    "imagePath": "Database\\Dog_100\\Dog_100_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7222705Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_100_Dog_100_6",
+    "name": "Dog_100",
+    "imagePath": "Database\\Dog_100\\Dog_100_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7232528Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_100_Dog_100_7",
+    "name": "Dog_100",
+    "imagePath": "Database\\Dog_100\\Dog_100_7.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7245689Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_100_Dog_100_8",
+    "name": "Dog_100",
+    "imagePath": "Database\\Dog_100\\Dog_100_8.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7245689Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1000_Dog_1000_1",
+    "name": "Dog_1000",
+    "imagePath": "Database\\Dog_1000\\Dog_1000_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7265958Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1000_Dog_1000_2",
+    "name": "Dog_1000",
+    "imagePath": "Database\\Dog_1000\\Dog_1000_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7265958Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1000_Dog_1000_3",
+    "name": "Dog_1000",
+    "imagePath": "Database\\Dog_1000\\Dog_1000_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7276031Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1000_Dog_1000_4",
+    "name": "Dog_1000",
+    "imagePath": "Database\\Dog_1000\\Dog_1000_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7276031Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1000_Dog_1000_5",
+    "name": "Dog_1000",
+    "imagePath": "Database\\Dog_1000\\Dog_1000_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7284277Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1000_Dog_1000_6",
+    "name": "Dog_1000",
+    "imagePath": "Database\\Dog_1000\\Dog_1000_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7284277Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1001_Dog_1001_1",
+    "name": "Dog_1001",
+    "imagePath": "Database\\Dog_1001\\Dog_1001_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7375642Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1001_Dog_1001_2",
+    "name": "Dog_1001",
+    "imagePath": "Database\\Dog_1001\\Dog_1001_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7395825Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1001_Dog_1001_3",
+    "name": "Dog_1001",
+    "imagePath": "Database\\Dog_1001\\Dog_1001_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7405647Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1001_Dog_1001_4",
+    "name": "Dog_1001",
+    "imagePath": "Database\\Dog_1001\\Dog_1001_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7415588Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1002_Dog_1002_1",
+    "name": "Dog_1002",
+    "imagePath": "Database\\Dog_1002\\Dog_1002_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7425565Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1002_Dog_1002_2",
+    "name": "Dog_1002",
+    "imagePath": "Database\\Dog_1002\\Dog_1002_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7440259Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1002_Dog_1002_3",
+    "name": "Dog_1002",
+    "imagePath": "Database\\Dog_1002\\Dog_1002_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7440259Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1002_Dog_1002_4",
+    "name": "Dog_1002",
+    "imagePath": "Database\\Dog_1002\\Dog_1002_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7451377Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1002_Dog_1002_5",
+    "name": "Dog_1002",
+    "imagePath": "Database\\Dog_1002\\Dog_1002_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7458631Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1002_Dog_1002_6",
+    "name": "Dog_1002",
+    "imagePath": "Database\\Dog_1002\\Dog_1002_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7458631Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1003_Dog_1003_1",
+    "name": "Dog_1003",
+    "imagePath": "Database\\Dog_1003\\Dog_1003_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7506791Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1003_Dog_1003_2",
+    "name": "Dog_1003",
+    "imagePath": "Database\\Dog_1003\\Dog_1003_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7556695Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1003_Dog_1003_3",
+    "name": "Dog_1003",
+    "imagePath": "Database\\Dog_1003\\Dog_1003_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7566824Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1003_Dog_1003_4",
+    "name": "Dog_1003",
+    "imagePath": "Database\\Dog_1003\\Dog_1003_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7576767Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1003_Dog_1003_5",
+    "name": "Dog_1003",
+    "imagePath": "Database\\Dog_1003\\Dog_1003_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7576767Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1003_Dog_1003_6",
+    "name": "Dog_1003",
+    "imagePath": "Database\\Dog_1003\\Dog_1003_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7586858Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1004_Dog_1004_1",
+    "name": "Dog_1004",
+    "imagePath": "Database\\Dog_1004\\Dog_1004_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.760691Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1004_Dog_1004_2",
+    "name": "Dog_1004",
+    "imagePath": "Database\\Dog_1004\\Dog_1004_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.760691Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1004_Dog_1004_3",
+    "name": "Dog_1004",
+    "imagePath": "Database\\Dog_1004\\Dog_1004_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7619648Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1004_Dog_1004_4",
+    "name": "Dog_1004",
+    "imagePath": "Database\\Dog_1004\\Dog_1004_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7627262Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1005_Dog_1005_1",
+    "name": "Dog_1005",
+    "imagePath": "Database\\Dog_1005\\Dog_1005_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7655533Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1005_Dog_1005_2",
+    "name": "Dog_1005",
+    "imagePath": "Database\\Dog_1005\\Dog_1005_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7685822Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1005_Dog_1005_3",
+    "name": "Dog_1005",
+    "imagePath": "Database\\Dog_1005\\Dog_1005_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7723882Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1005_Dog_1005_4",
+    "name": "Dog_1005",
+    "imagePath": "Database\\Dog_1005\\Dog_1005_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7733779Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1005_Dog_1005_5",
+    "name": "Dog_1005",
+    "imagePath": "Database\\Dog_1005\\Dog_1005_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.774377Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1005_Dog_1005_6",
+    "name": "Dog_1005",
+    "imagePath": "Database\\Dog_1005\\Dog_1005_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7753758Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1005_Dog_1005_7",
+    "name": "Dog_1005",
+    "imagePath": "Database\\Dog_1005\\Dog_1005_7.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7758824Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1006_Dog_1006_1",
+    "name": "Dog_1006",
+    "imagePath": "Database\\Dog_1006\\Dog_1006_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7769064Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1006_Dog_1006_2",
+    "name": "Dog_1006",
+    "imagePath": "Database\\Dog_1006\\Dog_1006_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7780923Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1006_Dog_1006_3",
+    "name": "Dog_1006",
+    "imagePath": "Database\\Dog_1006\\Dog_1006_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7788237Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1006_Dog_1006_4",
+    "name": "Dog_1006",
+    "imagePath": "Database\\Dog_1006\\Dog_1006_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7788237Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1006_Dog_1006_5",
+    "name": "Dog_1006",
+    "imagePath": "Database\\Dog_1006\\Dog_1006_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7808306Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1007_Dog_1007_1",
+    "name": "Dog_1007",
+    "imagePath": "Database\\Dog_1007\\Dog_1007_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.788229Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1007_Dog_1007_2",
+    "name": "Dog_1007",
+    "imagePath": "Database\\Dog_1007\\Dog_1007_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7892126Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1007_Dog_1007_3",
+    "name": "Dog_1007",
+    "imagePath": "Database\\Dog_1007\\Dog_1007_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7912106Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1007_Dog_1007_4",
+    "name": "Dog_1007",
+    "imagePath": "Database\\Dog_1007\\Dog_1007_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7912106Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1007_Dog_1007_5",
+    "name": "Dog_1007",
+    "imagePath": "Database\\Dog_1007\\Dog_1007_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7921957Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1008_Dog_1008_1",
+    "name": "Dog_1008",
+    "imagePath": "Database\\Dog_1008\\Dog_1008_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7960301Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1008_Dog_1008_2",
+    "name": "Dog_1008",
+    "imagePath": "Database\\Dog_1008\\Dog_1008_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.7979303Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1008_Dog_1008_3",
+    "name": "Dog_1008",
+    "imagePath": "Database\\Dog_1008\\Dog_1008_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8026142Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1008_Dog_1008_4",
+    "name": "Dog_1008",
+    "imagePath": "Database\\Dog_1008\\Dog_1008_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8045889Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1008_Dog_1008_5",
+    "name": "Dog_1008",
+    "imagePath": "Database\\Dog_1008\\Dog_1008_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8055868Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1008_Dog_1008_6",
+    "name": "Dog_1008",
+    "imagePath": "Database\\Dog_1008\\Dog_1008_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8065898Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1009_Dog_1009_1",
+    "name": "Dog_1009",
+    "imagePath": "Database\\Dog_1009\\Dog_1009_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8087826Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1009_Dog_1009_2",
+    "name": "Dog_1009",
+    "imagePath": "Database\\Dog_1009\\Dog_1009_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8092889Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1009_Dog_1009_3",
+    "name": "Dog_1009",
+    "imagePath": "Database\\Dog_1009\\Dog_1009_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8102971Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1009_Dog_1009_4",
+    "name": "Dog_1009",
+    "imagePath": "Database\\Dog_1009\\Dog_1009_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8112974Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_101_Dog_101_1",
+    "name": "Dog_101",
+    "imagePath": "Database\\Dog_101\\Dog_101_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.812278Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_101_Dog_101_10",
+    "name": "Dog_101",
+    "imagePath": "Database\\Dog_101\\Dog_101_10.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8280964Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_101_Dog_101_11",
+    "name": "Dog_101",
+    "imagePath": "Database\\Dog_101\\Dog_101_11.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8290057Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_101_Dog_101_2",
+    "name": "Dog_101",
+    "imagePath": "Database\\Dog_101\\Dog_101_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8143018Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_101_Dog_101_3",
+    "name": "Dog_101",
+    "imagePath": "Database\\Dog_101\\Dog_101_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8143018Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_101_Dog_101_4",
+    "name": "Dog_101",
+    "imagePath": "Database\\Dog_101\\Dog_101_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8183199Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_101_Dog_101_5",
+    "name": "Dog_101",
+    "imagePath": "Database\\Dog_101\\Dog_101_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8222508Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_101_Dog_101_6",
+    "name": "Dog_101",
+    "imagePath": "Database\\Dog_101\\Dog_101_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8244941Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_101_Dog_101_7",
+    "name": "Dog_101",
+    "imagePath": "Database\\Dog_101\\Dog_101_7.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8255791Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_101_Dog_101_8",
+    "name": "Dog_101",
+    "imagePath": "Database\\Dog_101\\Dog_101_8.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8260874Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_101_Dog_101_9",
+    "name": "Dog_101",
+    "imagePath": "Database\\Dog_101\\Dog_101_9.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8270969Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1010_Dog_1010_1",
+    "name": "Dog_1010",
+    "imagePath": "Database\\Dog_1010\\Dog_1010_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8310287Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1010_Dog_1010_2",
+    "name": "Dog_1010",
+    "imagePath": "Database\\Dog_1010\\Dog_1010_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8378991Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1010_Dog_1010_3",
+    "name": "Dog_1010",
+    "imagePath": "Database\\Dog_1010\\Dog_1010_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8402029Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1010_Dog_1010_4",
+    "name": "Dog_1010",
+    "imagePath": "Database\\Dog_1010\\Dog_1010_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8412045Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1011_Dog_1011_1",
+    "name": "Dog_1011",
+    "imagePath": "Database\\Dog_1011\\Dog_1011_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.842201Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1011_Dog_1011_2",
+    "name": "Dog_1011",
+    "imagePath": "Database\\Dog_1011\\Dog_1011_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8432105Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1011_Dog_1011_3",
+    "name": "Dog_1011",
+    "imagePath": "Database\\Dog_1011\\Dog_1011_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8441994Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1011_Dog_1011_4",
+    "name": "Dog_1011",
+    "imagePath": "Database\\Dog_1011\\Dog_1011_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8451056Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1011_Dog_1011_5",
+    "name": "Dog_1011",
+    "imagePath": "Database\\Dog_1011\\Dog_1011_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8471152Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1012_Dog_1012_1",
+    "name": "Dog_1012",
+    "imagePath": "Database\\Dog_1012\\Dog_1012_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8519958Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1012_Dog_1012_2",
+    "name": "Dog_1012",
+    "imagePath": "Database\\Dog_1012\\Dog_1012_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8559455Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1012_Dog_1012_3",
+    "name": "Dog_1012",
+    "imagePath": "Database\\Dog_1012\\Dog_1012_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8569623Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1012_Dog_1012_4",
+    "name": "Dog_1012",
+    "imagePath": "Database\\Dog_1012\\Dog_1012_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.857956Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1012_Dog_1012_5",
+    "name": "Dog_1012",
+    "imagePath": "Database\\Dog_1012\\Dog_1012_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8589539Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1012_Dog_1012_6",
+    "name": "Dog_1012",
+    "imagePath": "Database\\Dog_1012\\Dog_1012_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8599555Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1013_Dog_1013_1",
+    "name": "Dog_1013",
+    "imagePath": "Database\\Dog_1013\\Dog_1013_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8610765Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1013_Dog_1013_2",
+    "name": "Dog_1013",
+    "imagePath": "Database\\Dog_1013\\Dog_1013_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8620613Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1013_Dog_1013_3",
+    "name": "Dog_1013",
+    "imagePath": "Database\\Dog_1013\\Dog_1013_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8620613Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1013_Dog_1013_4",
+    "name": "Dog_1013",
+    "imagePath": "Database\\Dog_1013\\Dog_1013_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8640877Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1013_Dog_1013_5",
+    "name": "Dog_1013",
+    "imagePath": "Database\\Dog_1013\\Dog_1013_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.871Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1014_Dog_1014_1",
+    "name": "Dog_1014",
+    "imagePath": "Database\\Dog_1014\\Dog_1014_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8740288Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1014_Dog_1014_2",
+    "name": "Dog_1014",
+    "imagePath": "Database\\Dog_1014\\Dog_1014_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8750391Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1014_Dog_1014_3",
+    "name": "Dog_1014",
+    "imagePath": "Database\\Dog_1014\\Dog_1014_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8750391Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1014_Dog_1014_4",
+    "name": "Dog_1014",
+    "imagePath": "Database\\Dog_1014\\Dog_1014_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.876029Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1014_Dog_1014_5",
+    "name": "Dog_1014",
+    "imagePath": "Database\\Dog_1014\\Dog_1014_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8770282Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1014_Dog_1014_6",
+    "name": "Dog_1014",
+    "imagePath": "Database\\Dog_1014\\Dog_1014_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8780271Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1015_Dog_1015_1",
+    "name": "Dog_1015",
+    "imagePath": "Database\\Dog_1015\\Dog_1015_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8790321Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1015_Dog_1015_2",
+    "name": "Dog_1015",
+    "imagePath": "Database\\Dog_1015\\Dog_1015_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8790321Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1015_Dog_1015_3",
+    "name": "Dog_1015",
+    "imagePath": "Database\\Dog_1015\\Dog_1015_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8810454Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1015_Dog_1015_4",
+    "name": "Dog_1015",
+    "imagePath": "Database\\Dog_1015\\Dog_1015_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8879361Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1015_Dog_1015_5",
+    "name": "Dog_1015",
+    "imagePath": "Database\\Dog_1015\\Dog_1015_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8889316Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_1015_Dog_1015_6",
+    "name": "Dog_1015",
+    "imagePath": "Database\\Dog_1015\\Dog_1015_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:19:20.8899083Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2000_Dog_2000_1",
+    "name": "Dog_2000",
+    "imagePath": "Database\\Dog_2000\\Dog_2000_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.6983147Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2000_Dog_2000_2",
+    "name": "Dog_2000",
+    "imagePath": "Database\\Dog_2000\\Dog_2000_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7003247Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2000_Dog_2000_3",
+    "name": "Dog_2000",
+    "imagePath": "Database\\Dog_2000\\Dog_2000_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7061215Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2000_Dog_2000_4",
+    "name": "Dog_2000",
+    "imagePath": "Database\\Dog_2000\\Dog_2000_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7061215Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2000_Dog_2000_5",
+    "name": "Dog_2000",
+    "imagePath": "Database\\Dog_2000\\Dog_2000_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7061215Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2001_Dog_2001_1",
+    "name": "Dog_2001",
+    "imagePath": "Database\\Dog_2001\\Dog_2001_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7151763Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2001_Dog_2001_2",
+    "name": "Dog_2001",
+    "imagePath": "Database\\Dog_2001\\Dog_2001_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7151763Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2001_Dog_2001_3",
+    "name": "Dog_2001",
+    "imagePath": "Database\\Dog_2001\\Dog_2001_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7162994Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2001_Dog_2001_4",
+    "name": "Dog_2001",
+    "imagePath": "Database\\Dog_2001\\Dog_2001_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7174786Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2001_Dog_2001_5",
+    "name": "Dog_2001",
+    "imagePath": "Database\\Dog_2001\\Dog_2001_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7181772Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2002_Dog_2002_1",
+    "name": "Dog_2002",
+    "imagePath": "Database\\Dog_2002\\Dog_2002_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7192362Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2002_Dog_2002_2",
+    "name": "Dog_2002",
+    "imagePath": "Database\\Dog_2002\\Dog_2002_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7206321Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2002_Dog_2002_3",
+    "name": "Dog_2002",
+    "imagePath": "Database\\Dog_2002\\Dog_2002_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7216387Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2002_Dog_2002_4",
+    "name": "Dog_2002",
+    "imagePath": "Database\\Dog_2002\\Dog_2002_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7236317Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2002_Dog_2002_5",
+    "name": "Dog_2002",
+    "imagePath": "Database\\Dog_2002\\Dog_2002_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7236317Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2002_Dog_2002_6",
+    "name": "Dog_2002",
+    "imagePath": "Database\\Dog_2002\\Dog_2002_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7236317Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2002_Dog_2002_7",
+    "name": "Dog_2002",
+    "imagePath": "Database\\Dog_2002\\Dog_2002_7.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7248326Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2002_Dog_2002_8",
+    "name": "Dog_2002",
+    "imagePath": "Database\\Dog_2002\\Dog_2002_8.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7280491Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2003_Dog_2003_1",
+    "name": "Dog_2003",
+    "imagePath": "Database\\Dog_2003\\Dog_2003_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7310601Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2003_Dog_2003_2",
+    "name": "Dog_2003",
+    "imagePath": "Database\\Dog_2003\\Dog_2003_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7320263Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2003_Dog_2003_3",
+    "name": "Dog_2003",
+    "imagePath": "Database\\Dog_2003\\Dog_2003_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7320263Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2003_Dog_2003_4",
+    "name": "Dog_2003",
+    "imagePath": "Database\\Dog_2003\\Dog_2003_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7333462Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2003_Dog_2003_5",
+    "name": "Dog_2003",
+    "imagePath": "Database\\Dog_2003\\Dog_2003_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7345126Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2003_Dog_2003_6",
+    "name": "Dog_2003",
+    "imagePath": "Database\\Dog_2003\\Dog_2003_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7355177Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2004_Dog_2004_1",
+    "name": "Dog_2004",
+    "imagePath": "Database\\Dog_2004\\Dog_2004_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7375242Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2004_Dog_2004_2",
+    "name": "Dog_2004",
+    "imagePath": "Database\\Dog_2004\\Dog_2004_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7386375Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2004_Dog_2004_3",
+    "name": "Dog_2004",
+    "imagePath": "Database\\Dog_2004\\Dog_2004_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7386375Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2004_Dog_2004_4",
+    "name": "Dog_2004",
+    "imagePath": "Database\\Dog_2004\\Dog_2004_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7399992Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2005_Dog_2005_1",
+    "name": "Dog_2005",
+    "imagePath": "Database\\Dog_2005\\Dog_2005_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7399992Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2005_Dog_2005_2",
+    "name": "Dog_2005",
+    "imagePath": "Database\\Dog_2005\\Dog_2005_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7414886Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2005_Dog_2005_3",
+    "name": "Dog_2005",
+    "imagePath": "Database\\Dog_2005\\Dog_2005_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7425094Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2005_Dog_2005_4",
+    "name": "Dog_2005",
+    "imagePath": "Database\\Dog_2005\\Dog_2005_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7457722Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2005_Dog_2005_5",
+    "name": "Dog_2005",
+    "imagePath": "Database\\Dog_2005\\Dog_2005_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7467358Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2005_Dog_2005_6",
+    "name": "Dog_2005",
+    "imagePath": "Database\\Dog_2005\\Dog_2005_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7477353Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2006_Dog_2006_1",
+    "name": "Dog_2006",
+    "imagePath": "Database\\Dog_2006\\Dog_2006_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7495514Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2006_Dog_2006_2",
+    "name": "Dog_2006",
+    "imagePath": "Database\\Dog_2006\\Dog_2006_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7495514Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2006_Dog_2006_3",
+    "name": "Dog_2006",
+    "imagePath": "Database\\Dog_2006\\Dog_2006_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7495514Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2006_Dog_2006_4",
+    "name": "Dog_2006",
+    "imagePath": "Database\\Dog_2006\\Dog_2006_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7495514Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2006_Dog_2006_5",
+    "name": "Dog_2006",
+    "imagePath": "Database\\Dog_2006\\Dog_2006_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7529328Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2006_Dog_2006_6",
+    "name": "Dog_2006",
+    "imagePath": "Database\\Dog_2006\\Dog_2006_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7543061Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2007_Dog_2007_1",
+    "name": "Dog_2007",
+    "imagePath": "Database\\Dog_2007\\Dog_2007_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7555658Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2007_Dog_2007_2",
+    "name": "Dog_2007",
+    "imagePath": "Database\\Dog_2007\\Dog_2007_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7562329Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2007_Dog_2007_3",
+    "name": "Dog_2007",
+    "imagePath": "Database\\Dog_2007\\Dog_2007_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7562329Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2007_Dog_2007_4",
+    "name": "Dog_2007",
+    "imagePath": "Database\\Dog_2007\\Dog_2007_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7572524Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2008_Dog_2008_1",
+    "name": "Dog_2008",
+    "imagePath": "Database\\Dog_2008\\Dog_2008_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7585936Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2008_Dog_2008_2",
+    "name": "Dog_2008",
+    "imagePath": "Database\\Dog_2008\\Dog_2008_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7596158Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2008_Dog_2008_3",
+    "name": "Dog_2008",
+    "imagePath": "Database\\Dog_2008\\Dog_2008_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7626122Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2008_Dog_2008_4",
+    "name": "Dog_2008",
+    "imagePath": "Database\\Dog_2008\\Dog_2008_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7636012Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2008_Dog_2008_5",
+    "name": "Dog_2008",
+    "imagePath": "Database\\Dog_2008\\Dog_2008_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7645924Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2008_Dog_2008_6",
+    "name": "Dog_2008",
+    "imagePath": "Database\\Dog_2008\\Dog_2008_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7655942Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2008_Dog_2008_7",
+    "name": "Dog_2008",
+    "imagePath": "Database\\Dog_2008\\Dog_2008_7.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7655942Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2009_Dog_2009_1",
+    "name": "Dog_2009",
+    "imagePath": "Database\\Dog_2009\\Dog_2009_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.766873Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2009_Dog_2009_2",
+    "name": "Dog_2009",
+    "imagePath": "Database\\Dog_2009\\Dog_2009_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7678917Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2009_Dog_2009_3",
+    "name": "Dog_2009",
+    "imagePath": "Database\\Dog_2009\\Dog_2009_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7691654Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2009_Dog_2009_4",
+    "name": "Dog_2009",
+    "imagePath": "Database\\Dog_2009\\Dog_2009_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7706145Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2009_Dog_2009_5",
+    "name": "Dog_2009",
+    "imagePath": "Database\\Dog_2009\\Dog_2009_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7716197Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2010_Dog_2010_1",
+    "name": "Dog_2010",
+    "imagePath": "Database\\Dog_2010\\Dog_2010_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7726066Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2010_Dog_2010_2",
+    "name": "Dog_2010",
+    "imagePath": "Database\\Dog_2010\\Dog_2010_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7733012Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2010_Dog_2010_3",
+    "name": "Dog_2010",
+    "imagePath": "Database\\Dog_2010\\Dog_2010_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7733012Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2010_Dog_2010_4",
+    "name": "Dog_2010",
+    "imagePath": "Database\\Dog_2010\\Dog_2010_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.774315Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2010_Dog_2010_5",
+    "name": "Dog_2010",
+    "imagePath": "Database\\Dog_2010\\Dog_2010_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.774315Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2011_Dog_2011_1",
+    "name": "Dog_2011",
+    "imagePath": "Database\\Dog_2011\\Dog_2011_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7773933Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2011_Dog_2011_2",
+    "name": "Dog_2011",
+    "imagePath": "Database\\Dog_2011\\Dog_2011_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7803946Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2011_Dog_2011_3",
+    "name": "Dog_2011",
+    "imagePath": "Database\\Dog_2011\\Dog_2011_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7824039Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2011_Dog_2011_4",
+    "name": "Dog_2011",
+    "imagePath": "Database\\Dog_2011\\Dog_2011_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7829213Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2011_Dog_2011_5",
+    "name": "Dog_2011",
+    "imagePath": "Database\\Dog_2011\\Dog_2011_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7849645Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2011_Dog_2011_6",
+    "name": "Dog_2011",
+    "imagePath": "Database\\Dog_2011\\Dog_2011_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7859336Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2012_Dog_2012_1",
+    "name": "Dog_2012",
+    "imagePath": "Database\\Dog_2012\\Dog_2012_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7874941Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2012_Dog_2012_2",
+    "name": "Dog_2012",
+    "imagePath": "Database\\Dog_2012\\Dog_2012_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7874941Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2012_Dog_2012_3",
+    "name": "Dog_2012",
+    "imagePath": "Database\\Dog_2012\\Dog_2012_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7874941Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2012_Dog_2012_4",
+    "name": "Dog_2012",
+    "imagePath": "Database\\Dog_2012\\Dog_2012_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7885084Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2013_Dog_2013_1",
+    "name": "Dog_2013",
+    "imagePath": "Database\\Dog_2013\\Dog_2013_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7885084Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2013_Dog_2013_10",
+    "name": "Dog_2013",
+    "imagePath": "Database\\Dog_2013\\Dog_2013_10.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8008509Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2013_Dog_2013_11",
+    "name": "Dog_2013",
+    "imagePath": "Database\\Dog_2013\\Dog_2013_11.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8008509Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2013_Dog_2013_2",
+    "name": "Dog_2013",
+    "imagePath": "Database\\Dog_2013\\Dog_2013_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.790266Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2013_Dog_2013_3",
+    "name": "Dog_2013",
+    "imagePath": "Database\\Dog_2013\\Dog_2013_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.790266Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2013_Dog_2013_4",
+    "name": "Dog_2013",
+    "imagePath": "Database\\Dog_2013\\Dog_2013_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.790266Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2013_Dog_2013_5",
+    "name": "Dog_2013",
+    "imagePath": "Database\\Dog_2013\\Dog_2013_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7918026Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2013_Dog_2013_6",
+    "name": "Dog_2013",
+    "imagePath": "Database\\Dog_2013\\Dog_2013_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.792306Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2013_Dog_2013_7",
+    "name": "Dog_2013",
+    "imagePath": "Database\\Dog_2013\\Dog_2013_7.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.797309Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2013_Dog_2013_8",
+    "name": "Dog_2013",
+    "imagePath": "Database\\Dog_2013\\Dog_2013_8.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7983166Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2013_Dog_2013_9",
+    "name": "Dog_2013",
+    "imagePath": "Database\\Dog_2013\\Dog_2013_9.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.7995375Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2014_Dog_2014_1",
+    "name": "Dog_2014",
+    "imagePath": "Database\\Dog_2014\\Dog_2014_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.804076Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2014_Dog_2014_2",
+    "name": "Dog_2014",
+    "imagePath": "Database\\Dog_2014\\Dog_2014_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8049502Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2014_Dog_2014_3",
+    "name": "Dog_2014",
+    "imagePath": "Database\\Dog_2014\\Dog_2014_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8049502Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2014_Dog_2014_4",
+    "name": "Dog_2014",
+    "imagePath": "Database\\Dog_2014\\Dog_2014_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8062107Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2015_Dog_2015_1",
+    "name": "Dog_2015",
+    "imagePath": "Database\\Dog_2015\\Dog_2015_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8062107Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2015_Dog_2015_2",
+    "name": "Dog_2015",
+    "imagePath": "Database\\Dog_2015\\Dog_2015_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8075247Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2015_Dog_2015_3",
+    "name": "Dog_2015",
+    "imagePath": "Database\\Dog_2015\\Dog_2015_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8075247Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2015_Dog_2015_4",
+    "name": "Dog_2015",
+    "imagePath": "Database\\Dog_2015\\Dog_2015_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.808525Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2015_Dog_2015_5",
+    "name": "Dog_2015",
+    "imagePath": "Database\\Dog_2015\\Dog_2015_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.808525Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2016_Dog_2016_1",
+    "name": "Dog_2016",
+    "imagePath": "Database\\Dog_2016\\Dog_2016_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8145236Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2016_Dog_2016_2",
+    "name": "Dog_2016",
+    "imagePath": "Database\\Dog_2016\\Dog_2016_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8145236Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2016_Dog_2016_3",
+    "name": "Dog_2016",
+    "imagePath": "Database\\Dog_2016\\Dog_2016_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8157374Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2016_Dog_2016_4",
+    "name": "Dog_2016",
+    "imagePath": "Database\\Dog_2016\\Dog_2016_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8167386Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2016_Dog_2016_5",
+    "name": "Dog_2016",
+    "imagePath": "Database\\Dog_2016\\Dog_2016_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8174982Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2016_Dog_2016_6",
+    "name": "Dog_2016",
+    "imagePath": "Database\\Dog_2016\\Dog_2016_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8185332Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2017_Dog_2017_1",
+    "name": "Dog_2017",
+    "imagePath": "Database\\Dog_2017\\Dog_2017_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8199747Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2017_Dog_2017_2",
+    "name": "Dog_2017",
+    "imagePath": "Database\\Dog_2017\\Dog_2017_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8219731Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2017_Dog_2017_3",
+    "name": "Dog_2017",
+    "imagePath": "Database\\Dog_2017\\Dog_2017_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8219731Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2017_Dog_2017_4",
+    "name": "Dog_2017",
+    "imagePath": "Database\\Dog_2017\\Dog_2017_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8219731Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2017_Dog_2017_5",
+    "name": "Dog_2017",
+    "imagePath": "Database\\Dog_2017\\Dog_2017_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8234456Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2018_Dog_2018_1",
+    "name": "Dog_2018",
+    "imagePath": "Database\\Dog_2018\\Dog_2018_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8234456Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2018_Dog_2018_2",
+    "name": "Dog_2018",
+    "imagePath": "Database\\Dog_2018\\Dog_2018_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8250749Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2018_Dog_2018_3",
+    "name": "Dog_2018",
+    "imagePath": "Database\\Dog_2018\\Dog_2018_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8271154Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2018_Dog_2018_4",
+    "name": "Dog_2018",
+    "imagePath": "Database\\Dog_2018\\Dog_2018_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8301444Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2018_Dog_2018_5",
+    "name": "Dog_2018",
+    "imagePath": "Database\\Dog_2018\\Dog_2018_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8311438Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2018_Dog_2018_6",
+    "name": "Dog_2018",
+    "imagePath": "Database\\Dog_2018\\Dog_2018_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8323493Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2019_Dog_2019_1",
+    "name": "Dog_2019",
+    "imagePath": "Database\\Dog_2019\\Dog_2019_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8337747Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2019_Dog_2019_2",
+    "name": "Dog_2019",
+    "imagePath": "Database\\Dog_2019\\Dog_2019_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8337747Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2019_Dog_2019_3",
+    "name": "Dog_2019",
+    "imagePath": "Database\\Dog_2019\\Dog_2019_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8337747Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2019_Dog_2019_4",
+    "name": "Dog_2019",
+    "imagePath": "Database\\Dog_2019\\Dog_2019_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8337747Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2019_Dog_2019_5",
+    "name": "Dog_2019",
+    "imagePath": "Database\\Dog_2019\\Dog_2019_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8368113Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2019_Dog_2019_6",
+    "name": "Dog_2019",
+    "imagePath": "Database\\Dog_2019\\Dog_2019_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8368113Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2020_Dog_2020_1",
+    "name": "Dog_2020",
+    "imagePath": "Database\\Dog_2020\\Dog_2020_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8396795Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2020_Dog_2020_2",
+    "name": "Dog_2020",
+    "imagePath": "Database\\Dog_2020\\Dog_2020_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8403334Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2020_Dog_2020_3",
+    "name": "Dog_2020",
+    "imagePath": "Database\\Dog_2020\\Dog_2020_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8403334Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2021_Dog_2021_1",
+    "name": "Dog_2021",
+    "imagePath": "Database\\Dog_2021\\Dog_2021_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8413527Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2021_Dog_2021_2",
+    "name": "Dog_2021",
+    "imagePath": "Database\\Dog_2021\\Dog_2021_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8434662Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2021_Dog_2021_3",
+    "name": "Dog_2021",
+    "imagePath": "Database\\Dog_2021\\Dog_2021_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8466142Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2022_Dog_2022_1",
+    "name": "Dog_2022",
+    "imagePath": "Database\\Dog_2022\\Dog_2022_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8486349Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2022_Dog_2022_2",
+    "name": "Dog_2022",
+    "imagePath": "Database\\Dog_2022\\Dog_2022_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8517987Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2022_Dog_2022_3",
+    "name": "Dog_2022",
+    "imagePath": "Database\\Dog_2022\\Dog_2022_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8527834Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2023_Dog_2023_1",
+    "name": "Dog_2023",
+    "imagePath": "Database\\Dog_2023\\Dog_2023_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.853784Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2023_Dog_2023_2",
+    "name": "Dog_2023",
+    "imagePath": "Database\\Dog_2023\\Dog_2023_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8550914Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2023_Dog_2023_3",
+    "name": "Dog_2023",
+    "imagePath": "Database\\Dog_2023\\Dog_2023_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8550914Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2023_Dog_2023_4",
+    "name": "Dog_2023",
+    "imagePath": "Database\\Dog_2023\\Dog_2023_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8550914Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2023_Dog_2023_5",
+    "name": "Dog_2023",
+    "imagePath": "Database\\Dog_2023\\Dog_2023_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.856358Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2023_Dog_2023_6",
+    "name": "Dog_2023",
+    "imagePath": "Database\\Dog_2023\\Dog_2023_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.856358Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2024_Dog_2024_1",
+    "name": "Dog_2024",
+    "imagePath": "Database\\Dog_2024\\Dog_2024_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.856358Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2024_Dog_2024_2",
+    "name": "Dog_2024",
+    "imagePath": "Database\\Dog_2024\\Dog_2024_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8584389Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2024_Dog_2024_3",
+    "name": "Dog_2024",
+    "imagePath": "Database\\Dog_2024\\Dog_2024_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8615067Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2024_Dog_2024_4",
+    "name": "Dog_2024",
+    "imagePath": "Database\\Dog_2024\\Dog_2024_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8634658Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2025_Dog_2025_1",
+    "name": "Dog_2025",
+    "imagePath": "Database\\Dog_2025\\Dog_2025_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8658119Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2025_Dog_2025_2",
+    "name": "Dog_2025",
+    "imagePath": "Database\\Dog_2025\\Dog_2025_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.866892Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2025_Dog_2025_3",
+    "name": "Dog_2025",
+    "imagePath": "Database\\Dog_2025\\Dog_2025_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8672084Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2025_Dog_2025_4",
+    "name": "Dog_2025",
+    "imagePath": "Database\\Dog_2025\\Dog_2025_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8672084Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2025_Dog_2025_5",
+    "name": "Dog_2025",
+    "imagePath": "Database\\Dog_2025\\Dog_2025_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8672084Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2025_Dog_2025_6",
+    "name": "Dog_2025",
+    "imagePath": "Database\\Dog_2025\\Dog_2025_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8702575Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2026_Dog_2026_1",
+    "name": "Dog_2026",
+    "imagePath": "Database\\Dog_2026\\Dog_2026_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8702575Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2026_Dog_2026_2",
+    "name": "Dog_2026",
+    "imagePath": "Database\\Dog_2026\\Dog_2026_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8735412Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2026_Dog_2026_3",
+    "name": "Dog_2026",
+    "imagePath": "Database\\Dog_2026\\Dog_2026_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8745599Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2026_Dog_2026_4",
+    "name": "Dog_2026",
+    "imagePath": "Database\\Dog_2026\\Dog_2026_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8745599Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2027_Dog_2027_1",
+    "name": "Dog_2027",
+    "imagePath": "Database\\Dog_2027\\Dog_2027_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8776079Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2027_Dog_2027_2",
+    "name": "Dog_2027",
+    "imagePath": "Database\\Dog_2027\\Dog_2027_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8805859Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2027_Dog_2027_3",
+    "name": "Dog_2027",
+    "imagePath": "Database\\Dog_2027\\Dog_2027_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8815608Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2027_Dog_2027_4",
+    "name": "Dog_2027",
+    "imagePath": "Database\\Dog_2027\\Dog_2027_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8815608Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2027_Dog_2027_5",
+    "name": "Dog_2027",
+    "imagePath": "Database\\Dog_2027\\Dog_2027_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8828288Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2027_Dog_2027_6",
+    "name": "Dog_2027",
+    "imagePath": "Database\\Dog_2027\\Dog_2027_6.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8828288Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2028_Dog_2028_1",
+    "name": "Dog_2028",
+    "imagePath": "Database\\Dog_2028\\Dog_2028_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8850452Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2028_Dog_2028_2",
+    "name": "Dog_2028",
+    "imagePath": "Database\\Dog_2028\\Dog_2028_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8864076Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2028_Dog_2028_3",
+    "name": "Dog_2028",
+    "imagePath": "Database\\Dog_2028\\Dog_2028_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8874133Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2028_Dog_2028_4",
+    "name": "Dog_2028",
+    "imagePath": "Database\\Dog_2028\\Dog_2028_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8884152Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2028_Dog_2028_5",
+    "name": "Dog_2028",
+    "imagePath": "Database\\Dog_2028\\Dog_2028_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8894016Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2029_Dog_2029_1",
+    "name": "Dog_2029",
+    "imagePath": "Database\\Dog_2029\\Dog_2029_1.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8912449Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2029_Dog_2029_2",
+    "name": "Dog_2029",
+    "imagePath": "Database\\Dog_2029\\Dog_2029_2.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8912449Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2029_Dog_2029_3",
+    "name": "Dog_2029",
+    "imagePath": "Database\\Dog_2029\\Dog_2029_3.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8922528Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2029_Dog_2029_4",
+    "name": "Dog_2029",
+    "imagePath": "Database\\Dog_2029\\Dog_2029_4.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8962771Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  },
+  {
+    "id": "Dog_2029_Dog_2029_5",
+    "name": "Dog_2029",
+    "imagePath": "Database\\Dog_2029\\Dog_2029_5.jpg",
+    "features": {},
+    "createdAt": "2025-09-20T17:33:26.8972938Z",
+    "boundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "confidence": 0
+    }
+  }
+]

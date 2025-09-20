@@ -1,0 +1,51 @@
+{
+  "models": {
+    "face_detection": {
+      "path": "face_detection.onnx",
+      "input_shape": [
+        1,
+        3,
+        320,
+        320
+      ],
+      "output_shape": [
+        1,
+        100,
+        6
+      ],
+      "description": "Face detection model for locating dog faces in images",
+      "source": "Pets-Face-Recognition repository"
+    },
+    "dogfacenet": {
+      "path": "dogfacenet.onnx",
+      "input_shape": [
+        1,
+        3,
+        160,
+        160
+      ],
+      "output_shape": [
+        1,
+        512
+      ],
+      "description": "DogFaceNet feature extraction model for face recognition",
+      "source": "DogFaceNet repository"
+    }
+  },
+  "source_repositories": {
+    "dogfacenet": "https://github.com/GuillaumeMougeot/DogFaceNet",
+    "pets_recognition": "https://github.com/MarQuisCheshire/Pets-Face-Recognition"
+  },
+  "conversion_info": {
+    "converted_from": "PyTorch models",
+    "opset_version": 11,
+    "compatible_with": "ONNX Runtime 1.16.3",
+    "framework": "C# .NET 10",
+    "platform": "Windows, MAUI (Android, iOS)"
+  },
+  "usage": {
+    "face_detection": "Detects and localizes dog faces in images",
+    "feature_extraction": "Extracts 512-dimensional feature vectors for recognition",
+    "integration": "Ready for C# .NET 10 and MAUI applications"
+  }
+}

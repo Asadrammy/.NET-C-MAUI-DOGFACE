@@ -1,0 +1,32 @@
+{
+  "model_type": "Custom Dog Similarity Model",
+  "trained_on": "Your Database",
+  "similarity_methods": [
+    {
+      "name": "histogram_similarity",
+      "weight": 0.4,
+      "description": "Color distribution comparison"
+    },
+    {
+      "name": "color_similarity",
+      "weight": 0.3,
+      "description": "Average color comparison"
+    },
+    {
+      "name": "texture_similarity",
+      "weight": 0.3,
+      "description": "Texture and pattern comparison"
+    }
+  ],
+  "thresholds": {
+    "high_confidence": 0.8,
+    "medium_confidence": 0.6,
+    "low_confidence": 0.4,
+    "minimum_threshold": 0.2
+  },
+  "training_data": {
+    "database_path": "Database",
+    "total_dogs": 1034,
+    "total_images": 6664
+  }
+}

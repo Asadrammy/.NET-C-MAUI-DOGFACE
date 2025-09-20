@@ -1,0 +1,54 @@
+{
+  "recognition": {
+    "default_threshold": 0.4,
+    "fallback_thresholds": [
+      0.3,
+      0.35,
+      0.45,
+      0.5
+    ],
+    "confidence_mapping": {
+      "high": {
+        "min": 0.7,
+        "message": "High confidence match - very likely correct"
+      },
+      "good": {
+        "min": 0.5,
+        "max": 0.69,
+        "message": "Good match - verify with additional images"
+      },
+      "possible": {
+        "min": 0.4,
+        "max": 0.49,
+        "message": "Possible match - manual verification recommended"
+      },
+      "close": {
+        "min": 0.3,
+        "max": 0.39,
+        "message": "Close but no match - dog may not be in database"
+      },
+      "weak": {
+        "min": 0.1,
+        "max": 0.29,
+        "message": "Weak similarity - check image quality"
+      },
+      "none": {
+        "max": 0.09,
+        "message": "No similarity - ensure clear dog face in image"
+      }
+    }
+  },
+  "suggestions": {
+    "no_match": [
+      "Try different images of the same dog",
+      "Ensure good lighting and clear face visibility",
+      "Check if dog is already in database",
+      "Consider adding this dog to database"
+    ],
+    "low_confidence": [
+      "Verify match manually",
+      "Use multiple images for verification",
+      "Check image quality and angle"
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "recognition_enhancement": {
+    "strategies": [
+      {
+        "name": "Multi-Threshold Matching",
+        "thresholds": [
+          0.2,
+          0.25,
+          0.3,
+          0.35,
+          0.4,
+          0.45,
+          0.5
+        ],
+        "description": "Test multiple similarity thresholds to find best matches"
+      },
+      {
+        "name": "Feature Similarity Analysis",
+        "enable": true,
+        "description": "Analyze feature vectors for partial matches"
+      },
+      {
+        "name": "Confidence Scoring",
+        "enable": true,
+        "description": "Provide confidence levels for all results"
+      }
+    ]
+  },
+  "improved_matching": {
+    "very_low_threshold": 0.1,
+    "low_threshold": 0.2,
+    "medium_threshold": 0.3,
+    "high_threshold": 0.4,
+    "very_high_threshold": 0.5,
+    "confidence_levels": {
+      "very_high": {
+        "min": 0.8,
+        "message": "Very High Confidence - Almost certain match"
+      },
+      "high": {
+        "min": 0.6,
+        "max": 0.79,
+        "message": "High Confidence - Very likely match"
+      },
+      "medium": {
+        "min": 0.4,
+        "max": 0.59,
+        "message": "Medium Confidence - Possible match"
+      },
+      "low": {
+        "min": 0.2,
+        "max": 0.39,
+        "message": "Low Confidence - Weak similarity"
+      },
+      "very_low": {
+        "min": 0.1,
+        "max": 0.19,
+        "message": "Very Low Confidence - Minimal similarity"
+      },
+      "none": {
+        "max": 0.09,
+        "message": "No Confidence - No similarity detected"
+      }
+    }
+  },
+  "user_feedback": {
+    "always_show_best_match": true,
+    "show_confidence_explanation": true,
+    "provide_suggestions": true,
+    "show_processing_details": true
+  }
+}

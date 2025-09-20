@@ -1,0 +1,8 @@
+{
+  "database_name": "Full GitHub DogFaceNet Dataset",
+  "source": "GitHub Release",
+  "total_dogs": 1034,
+  "total_images": 6664,
+  "setup_date": "2025-01-20",
+  "description": "Complete GitHub DogFaceNet dataset with 1,034+ dogs for recognition"
+}

@@ -47,8 +47,15 @@ bld/
 *.vspx
 *.sap
 
-# Python files (development/testing scripts)
-*.py
+# Python test files only (exclude test files but keep other Python scripts)
+*test*.py
+test_*.py
+*_test.py
+verify_*.py
+validate_*.py
+check_*.py
+
+# Python cache and environment files
 *.pyc
 __pycache__/
 *.pyo
@@ -62,114 +69,114 @@ pip-delete-this-directory.txt
 *.egg-info/
 dist/
 build/
-training_requirements.txt
-fine_tuning_config.json
 
-# Dataset and Model files (too large for GitHub)
-Database*/
-Models*/
-Models_Backup*/
-Datasets*/
-Pets-Face-Recognition/
+# Include datasets and models (removed exclusion)
+# Database*/
+# Models*/
+# Models_Backup*/
+# Datasets*/
+# Pets-Face-Recognition/
 
-# Test and report files
+# Only exclude test-specific report files
 *_TEST_REPORT.md
-*_SUCCESS_REPORT.md
-*_STATUS.md
-*_GUIDE.md
-*_SOLUTION.md
-*_REPORT.json
-*_REPORT.md
-*_CHECKLIST.md
-*_SUMMARY.md
-*_ASSESSMENT.md
-*_IMPLEMENTATION_SUCCESS.md
-*_COMPLETION_REPORT.md
-*_VERIFICATION_REPORT.md
-*_ENHANCEMENT_REPORT.json
-*_INTEGRATION_REPORT.md
-*_FIX_REPORT.md
-*_OPTIONS_AND_SOLUTION.md
-*_INTEGRATION_COMPLETE_FINAL.md
-*_INTEGRATION_COMPLETION_GUIDE.md
-*_INTEGRATION_STATUS_SUMMARY.md
-*_MANUAL_SYSTEM_CHECK_GUIDE.md
-*_MODEL_ACQUISITION_GUIDE.md
-*_ONNX_MODELS_FIXED_GUIDE.md
-*_PROJECT_COMPLETION_CHECKLIST.md
+*_TESTING_REPORT.md
+*_CLIENT_TEST*.md
 *_PROJECT_IMAGE_TEST_REPORT.md
-*_RESOLVE_NO_MATCH_FOUND_SOLUTION.md
-*_SYSTEM_IMPROVEMENT_GUIDE.md
-*_SYSTEM_IMPROVEMENT_REPORT.md
-*_TRAINING_OPTIONS_AND_SOLUTION.md
-*_CLIENT_IMPLEMENTATION_GUIDE.md
-*_CLIENT_TEST_REPORT.md
-*_CLIENT_TESTING_REPORT.md
-*_CLIENT_USAGE_TEST_REPORT.md
-*_COMPREHENSIVE_DATASET_SUCCESS_REPORT.md
-*_COMPREHENSIVE_TEST_RESULTS.md
-*_COMPREHENSIVE_VERIFICATION_REPORT.json
-*_DIRECT_IMAGE_COMPARISON_IMPLEMENTATION_SUCCESS.md
 *_DIRECT_IMAGE_COMPARISON_TEST_REPORT.md
-*_FINAL_CLIENT_REQUIREMENTS_VERIFICATION_REPORT.md
-*_FINAL_CLIENT_VERIFICATION_REPORT.md
-*_FINAL_COMPLETE_DATASET_REPORT.md
-*_FINAL_DATASET_AND_INTEGRATION_STATUS.md
-*_FINAL_DATASET_DOWNLOAD_STATUS.md
-*_FINAL_DATASET_SUCCESS_REPORT.md
-*_FINAL_ENHANCEMENT_SUCCESS_REPORT.md
-*_FINAL_GITHUB_DATASET_SUCCESS_REPORT.md
-*_FINAL_INTEGRATION_REPORT.md
-*_FINAL_INTEGRATION_STATUS.md
-*_FINAL_ONNX_FIX_REPORT.md
-*_FINAL_PROJECT_READINESS_ASSESSMENT.md
-*_FULL_DATASET_SETUP_SUCCESS_REPORT.md
-*_INTEGRATION_COMPLETE_FINAL.md
-*_INTEGRATION_COMPLETION_GUIDE.md
-*_INTEGRATION_STATUS_SUMMARY.md
-*_MANUAL_SYSTEM_CHECK_GUIDE.md
-*_MAUI_COMPATIBILITY_FIX_REPORT.md
-*_MODEL_ACQUISITION_GUIDE.md
-*_ONNX_MODELS_FIXED_GUIDE.md
-*_OPTION1_COMPLETION_REPORT.md
-*_PROJECT_COMPLETION_CHECKLIST.md
-*_PROJECT_IMAGE_TEST_REPORT.md
-*_RESOLVE_NO_MATCH_FOUND_SOLUTION.md
-*_SYSTEM_IMPROVEMENT_GUIDE.md
-*_SYSTEM_IMPROVEMENT_REPORT.md
-*_TRAINING_OPTIONS_AND_SOLUTION.md
 
-# Test files and scripts
+# Keep other documentation and reports
+# *_SUCCESS_REPORT.md
+# *_STATUS.md
+# *_GUIDE.md
+# *_SOLUTION.md
+# *_REPORT.json
+# *_REPORT.md
+# *_CHECKLIST.md
+# *_SUMMARY.md
+# *_ASSESSMENT.md
+# *_IMPLEMENTATION_SUCCESS.md
+# *_COMPLETION_REPORT.md
+# *_VERIFICATION_REPORT.md
+# *_ENHANCEMENT_REPORT.json
+# *_INTEGRATION_REPORT.md
+# *_FIX_REPORT.md
+# *_OPTIONS_AND_SOLUTION.md
+# *_INTEGRATION_COMPLETE_FINAL.md
+# *_INTEGRATION_COMPLETION_GUIDE.md
+# *_INTEGRATION_STATUS_SUMMARY.md
+# *_MANUAL_SYSTEM_CHECK_GUIDE.md
+# *_MODEL_ACQUISITION_GUIDE.md
+# *_ONNX_MODELS_FIXED_GUIDE.md
+# *_PROJECT_COMPLETION_CHECKLIST.md
+# *_RESOLVE_NO_MATCH_FOUND_SOLUTION.md
+# *_SYSTEM_IMPROVEMENT_GUIDE.md
+# *_SYSTEM_IMPROVEMENT_REPORT.md
+# *_TRAINING_OPTIONS_AND_SOLUTION.md
+# *_CLIENT_IMPLEMENTATION_GUIDE.md
+# *_COMPREHENSIVE_DATASET_SUCCESS_REPORT.md
+# *_COMPREHENSIVE_TEST_RESULTS.md
+# *_COMPREHENSIVE_VERIFICATION_REPORT.json
+# *_DIRECT_IMAGE_COMPARISON_IMPLEMENTATION_SUCCESS.md
+# *_FINAL_CLIENT_REQUIREMENTS_VERIFICATION_REPORT.md
+# *_FINAL_CLIENT_VERIFICATION_REPORT.md
+# *_FINAL_COMPLETE_DATASET_REPORT.md
+# *_FINAL_DATASET_AND_INTEGRATION_STATUS.md
+# *_FINAL_DATASET_DOWNLOAD_STATUS.md
+# *_FINAL_DATASET_SUCCESS_REPORT.md
+# *_FINAL_ENHANCEMENT_SUCCESS_REPORT.md
+# *_FINAL_GITHUB_DATASET_SUCCESS_REPORT.md
+# *_FINAL_INTEGRATION_REPORT.md
+# *_FINAL_INTEGRATION_STATUS.md
+# *_FINAL_ONNX_FIX_REPORT.md
+# *_FINAL_PROJECT_READINESS_ASSESSMENT.md
+# *_FULL_DATASET_SETUP_SUCCESS_REPORT.md
+# *_INTEGRATION_COMPLETE_FINAL.md
+# *_INTEGRATION_COMPLETION_GUIDE.md
+# *_INTEGRATION_STATUS_SUMMARY.md
+# *_MANUAL_SYSTEM_CHECK_GUIDE.md
+# *_MAUI_COMPATIBILITY_FIX_REPORT.md
+# *_MODEL_ACQUISITION_GUIDE.md
+# *_ONNX_MODELS_FIXED_GUIDE.md
+# *_OPTION1_COMPLETION_REPORT.md
+# *_PROJECT_COMPLETION_CHECKLIST.md
+# *_RESOLVE_NO_MATCH_FOUND_SOLUTION.md
+# *_SYSTEM_IMPROVEMENT_GUIDE.md
+# *_SYSTEM_IMPROVEMENT_REPORT.md
+# *_TRAINING_OPTIONS_AND_SOLUTION.md
+
+# Only exclude test files, keep utility scripts
 test_*.py
 test_*.bat
 test_*.ps1
 test_*.txt
 *_test.py
-*_verification.py
-*_download*.py
-*_create*.py
-*_setup*.py
-*_organize*.py
-*_convert*.py
-*_copy*.py
-*_enhance*.py
-*_fine_tune*.py
-*_train*.py
-*_verify*.py
-*_analyze*.py
-*_find*.py
-*_get*.py
-*_start*.py
-*_quick*.py
-*_simple*.py
-*_comprehensive*.py
-*_advanced*.py
-*_integration*.py
 *_validate*.bat
 *_guaranteed_matches.bat
-*_setup.bat
-*_structure.bat
-*_system.ps1
+
+# Keep utility scripts (commented out exclusions)
+# *_verification.py
+# *_download*.py
+# *_create*.py
+# *_setup*.py
+# *_organize*.py
+# *_convert*.py
+# *_copy*.py
+# *_enhance*.py
+# *_fine_tune*.py
+# *_train*.py
+# *_verify*.py
+# *_analyze*.py
+# *_find*.py
+# *_get*.py
+# *_start*.py
+# *_quick*.py
+# *_simple*.py
+# *_comprehensive*.py
+# *_advanced*.py
+# *_integration*.py
+# *_setup.bat
+# *_structure.bat
+# *_system.ps1
 
 # Configuration and temporary files
 *.tmp
@@ -279,8 +286,8 @@ jspm_packages/
 tmp/
 temp/
 
-# Large model files (should be downloaded separately)
-*.onnx
+# Large model files (keep smaller ones, exclude very large)
+# *.onnx  # Allow ONNX models
 *.pb
 *.h5
 *.pkl
