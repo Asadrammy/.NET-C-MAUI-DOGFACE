@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <!-- MAUI Compatibility -->
+    <UseMaui>false</UseMaui>
+    <UseMauiExplicit>false</UseMauiExplicit>
+    <EnableMaui>false</EnableMaui>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DogFaceNet.Core\DogFaceNet.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- MAUI Compatible Dependencies -->
+    <PackageReference Include="SkiaSharp" Version="2.88.6" />
+    <PackageReference Include="Microsoft.ML.OnnxRuntime" Version="1.16.3" />
+  </ItemGroup>
+
+</Project>
